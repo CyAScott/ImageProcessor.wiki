@@ -16,9 +16,9 @@ The compiled exe will be locate in src\ImageProcessor\ImageProcessor\bin\Debug.
 
 # Using Mono (xbuild)
 
-Navigate to the src/ImageProcessor folder in the repository using the console. Then type the following command to compile the project:
+Make sure you have the mono tools installed on your machine (see [link](http://www.mono-project.com/docs/getting-started/install/linux/) for install steps). Navigate to the src/ImageProcessor folder in the repository using the console. Then type the following command to compile the project:
 
-`nuget restore ImageProcessor.sln -noninteractive`
+`mono nuget restore ImageProcessor.sln -noninteractive`
 
 Then run:
 

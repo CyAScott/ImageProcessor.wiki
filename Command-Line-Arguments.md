@@ -11,11 +11,11 @@ The general format for arguments is:
 
 `-Input <input file path> ... {pipe line arguments and parameters} ... -Output <output file path>`
 
-Where <input file path> is the relative path to the input file, {pipe line arguments and parameters} is a series of arguments with parameters which tells the program what effects to apply to the image, and <output file path> is the relative path to save the rendered file. The order of the {pipe line arguments and parameters} does matter. Some arguments require additional parameters proceeding the argument (i.e. -Input baboon.pgm) while others do not (i.e. -Help).
+Where <input file path> is the relative path to the input file, {pipe line arguments and parameters} is a series of arguments with parameters which tells the program what filters to apply to the image, and <output file path> is the relative path to save the rendered file. The order of the {pipe line arguments and parameters} does matter. Some arguments require additional parameters proceeding the argument (i.e. -Input baboon.pgm) while others do not (i.e. -Help).
 
-## Pipe Line Arguments and Parameters (Effects)
+## Pipe Line Arguments and Parameters (Filters)
 
-You can apply as many effects on an image as you want. The order in which those effects are applied to the image depends on the order the argument plus its parameters was given to the program. For example:
+You can apply as many filters on an image as you want. The order in which those filters are applied to the image depends on the order the argument plus its parameters was given to the program. For example:
 
 This applies the median filter first, then the threshold filter:<br/>
 `ImageProcessor.exe -Input baboon.pgm -Median -ThresholdFilter -Output baboon.jpg`

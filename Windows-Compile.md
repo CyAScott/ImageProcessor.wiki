@@ -1,31 +1,26 @@
+# Before Attempting to Compile
+Make sure that you have cloned this repository to your machine and you have navigated to the root folder for this repository.
 # Windows with Visual Studio
 
 This project will compile with Visual Studio 2013 or greater. Just follow the normal process for opening and compiling the project using Visual Studio. See this [link](https://msdn.microsoft.com/en-us/library/ms233809.aspx) for more information.
 
 # Using MsBuild
 
-Navigate to the src\ImageProcessor folder in the repository using the console. Then type the following command to compile the project:
+A script was made that will compile the solution for you. Simply run:
 
-`nuget restore ImageProcessor.sln -noninteractive`
-
-Then run:
-
-`C:\Windows\Microsoft.NET\Framework\v4.0.30319\MSBuild.exe ImageProcessor.sln /target:rebuild /p:VisualStudioVersion=12.0 /verbosity:Detailed`
-
-The compiled exe will be locate in src\ImageProcessor\ImageProcessor\bin\Debug.
+`ms.build.bat`
 
 # Using Mono (xbuild)
 
-Make sure you have the mono tools installed on your machine (see [link](http://www.mono-project.com/docs/getting-started/install/linux/) for install steps). Navigate to the src/ImageProcessor folder in the repository using the console. Then type the following command to compile the project:
+## Prerequisites
 
-`mono nuget restore ImageProcessor.sln -noninteractive`
+You must have the mono complete package installed on your machine. You can do this by running this command:
 
-Then run:
+`sudo apt-get install mono-complete`
 
-`xbuild ImageProcessor.sln /target:rebuild`
+If you do not have apt-get you can follow [these instructions](http://www.mono-project.com/docs/getting-started/install/linux/) to install mono. After mono is installed there is a shell script in the root of the repository called 'mono.build.sh' that will compile the solution. Make sure the execute this script.
 
-The compiled exe will be locate in src/ImageProcessor/ImageProcessor/bin/Debug.
+# After Compiling
+The compiled program is located at: src/ImageProcessor/ImageProcessor/bin/Release/ImageProcessor.exe. If you are using mono, make run the program like:
 
-An example for running the program using mono is below:
-
-`mono ImageProcessor.exe -Input baboon.pgm -Output baboon.jpg`
+`mono src/ImageProcessor/ImageProcessor/bin/Release/ImageProcessor.exe -input input.jpg -output output.jpg`

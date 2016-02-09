@@ -21,7 +21,7 @@ This applies the median filter first, then the threshold filter:<br/>
 `ImageProcessor.exe -Input baboon.pgm -Median -ThresholdFilter -Output baboon.jpg`
 
 This applies the threshold filter first, then the median filter:<br/>
-`ImageProcessor.exe -Input baboon.pgm -Median -ThresholdFilter -Output baboon.jpg`
+`ImageProcessor.exe -Input baboon.pgm -ThresholdFilter -Median -Output baboon.jpg`
 
 # Examples
 Converts the image to gray scale:<br/>
